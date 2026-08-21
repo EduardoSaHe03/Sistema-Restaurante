@@ -125,3 +125,11 @@ El archivo `.env.example` sirve únicamente como referencia para configurar un e
 Este repositorio fue preparado exclusivamente para demostrar arquitectura, desarrollo, funcionalidades y prácticas de ingeniería de software.
 
 La versión pública fue sanitizada para excluir toda información operativa o identificable del restaurante original.
+
+## Pruebas en la versión pública
+
+El repositorio incluye pruebas automatizadas del sistema.
+
+El flujo de integración continua de esta versión pública ejecuta únicamente las pruebas que no dependen de información, seeders, infraestructura ni scripts de despliegue excluidos durante el proceso de sanitización.
+
+La suite interna completa también contempla escenarios de producción, instalación Windows, respaldos, simulaciones operativas y datos de inicialización que no forman parte del repositorio público.

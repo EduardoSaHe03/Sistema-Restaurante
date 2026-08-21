@@ -1,4 +1,4 @@
-name: Tests
+name: Portfolio Tests
 
 on:
   push:
@@ -9,7 +9,8 @@ on:
       - main
 
 jobs:
-  ci:
+  tests:
+    name: Laravel 13 / PHP 8.4
     runs-on: ubuntu-latest
 
     steps:
@@ -38,8 +39,7 @@ jobs:
           chmod -R 777 storage bootstrap/cache
 
       - name: Prepare environment
-        run: |
-          cp .env.example .env
+        run: cp .env.example .env
 
       - name: Install Composer dependencies
         run: composer install --no-interaction --prefer-dist --optimize-autoloader
@@ -53,7 +53,7 @@ jobs:
       - name: Build frontend
         run: npm run build
 
-      - name: Run tests
+      - name: Run portfolio-safe test suite
         env:
           DB_CONNECTION: sqlite
           DB_DATABASE: ":memory:"
@@ -61,4 +61,13 @@ jobs:
           SESSION_DRIVER: array
           QUEUE_CONNECTION: sync
           MAIL_MAILER: array
-        run: php artisan test
+        run: |
+          php artisan test \
+            tests/Unit/ExampleTest.php \
+            tests/Feature/AdminUserValidationTest.php \
+            tests/Feature/Auth \
+            tests/Feature/DashboardTest.php \
+            tests/Feature/ExampleTest.php \
+            tests/Feature/InventoryFoundationTest.php \
+            tests/Feature/Settings \
+            tests/Feature/Teams
