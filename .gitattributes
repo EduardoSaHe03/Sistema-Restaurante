@@ -1,0 +1,25 @@
+* text=auto eol=lf
+
+*.blade.php diff=html
+*.css diff=css
+*.html diff=html
+*.md diff=markdown
+*.php diff=php
+
+CHANGELOG.md export-ignore
+README.md export-ignore
+.github/workflows/browser-tests.yml export-ignore
+
+.env export-ignore
+.git export-ignore
+.github export-ignore
+.agents export-ignore
+.codex export-ignore
+.codex_video_frames export-ignore
+node_modules export-ignore
+vendor export-ignore
+storage/logs export-ignore
+storage/framework export-ignore
+storage/app/private export-ignore
+database/*.sqlite export-ignore
+*.bak export-ignore

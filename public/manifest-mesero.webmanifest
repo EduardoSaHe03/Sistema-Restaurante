@@ -1,0 +1,27 @@
+{
+    "id": "/mesero",
+    "name": "Restaurante Restaurante Demo - Mesero",
+    "short_name": "Restaurante Demo Mesero",
+    "description": "Acceso rapido para meseros de Restaurante Restaurante Demo",
+    "start_url": "/mesero/login",
+    "scope": "/",
+    "display": "standalone",
+    "orientation": "landscape",
+    "background_color": "#102f4b",
+    "theme_color": "#10264a",
+    "lang": "es-MX",
+    "icons": [
+        {
+            "src": "/icons/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "/icons/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ]
+}
